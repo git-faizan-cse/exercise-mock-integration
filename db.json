@@ -1,0 +1,279 @@
+{
+  "users": [
+    {
+      "id": "usr_001",
+      "userName": "john.doe@seatbase.com",
+      "name": { "givenName": "John", "familyName": "Doe" },
+      "emails": [{ "value": "john.doe@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "Engineering Manager",
+      "department": "Engineering",
+      "meta": { "created": "2024-01-15T09:00:00Z", "lastModified": "2025-02-10T11:00:00Z" }
+    },
+    {
+      "id": "usr_002",
+      "userName": "jane.smith@seatbase.com",
+      "name": { "givenName": "Jane", "familyName": "Smith" },
+      "emails": [{ "value": "jane.smith@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Guest",
+      "title": null,
+      "department": null,
+      "meta": { "created": "2024-03-22T14:30:00Z", "lastModified": "2024-03-22T14:30:00Z" }
+    },
+    {
+      "id": "usr_003",
+      "userName": "deploy-bot@seatbase.com",
+      "name": { "givenName": "Deploy", "familyName": "Bot" },
+      "emails": [{ "value": "deploy-bot@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "ServiceAccount",
+      "title": null,
+      "department": "Engineering",
+      "meta": { "created": "2023-11-01T00:00:00Z", "lastModified": "2023-11-01T00:00:00Z" }
+    },
+    {
+      "id": "usr_004",
+      "userName": "emily.chen@seatbase.com",
+      "name": { "givenName": "Emily", "familyName": "Chen" },
+      "emails": [{ "value": "emily.chen@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "Product Manager",
+      "department": "Product",
+      "meta": { "created": "2023-06-10T08:00:00Z", "lastModified": "2025-01-05T10:00:00Z" }
+    },
+    {
+      "id": "usr_005",
+      "userName": "carlos.ruiz@seatbase.com",
+      "name": { "givenName": "Carlos", "familyName": "Ruiz" },
+      "emails": [{ "value": "carlos.ruiz@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "Senior Software Engineer",
+      "department": "Engineering",
+      "meta": { "created": "2022-09-01T09:00:00Z", "lastModified": "2024-11-20T14:00:00Z" }
+    },
+    {
+      "id": "usr_006",
+      "userName": "priya.patel@seatbase.com",
+      "name": { "givenName": "Priya", "familyName": "Patel" },
+      "emails": [{ "value": "priya.patel@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "Data Analyst",
+      "department": "Analytics",
+      "meta": { "created": "2023-02-14T10:30:00Z", "lastModified": "2025-03-01T09:00:00Z" }
+    },
+    {
+      "id": "usr_007",
+      "userName": "tom.nguyen@seatbase.com",
+      "name": { "givenName": "Tom", "familyName": "Nguyen" },
+      "emails": [{ "value": "tom.nguyen@seatbase.com", "primary": true }],
+      "active": false,
+      "userType": "Member",
+      "title": "Sales Executive",
+      "department": "Sales",
+      "meta": { "created": "2021-05-03T08:00:00Z", "lastModified": "2024-08-15T16:00:00Z" }
+    },
+    {
+      "id": "usr_008",
+      "userName": "sarah.okafor@seatbase.com",
+      "name": { "givenName": "Sarah", "familyName": "Okafor" },
+      "emails": [{ "value": "sarah.okafor@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "HR Business Partner",
+      "department": "Human Resources",
+      "meta": { "created": "2022-01-10T09:00:00Z", "lastModified": "2025-04-02T11:00:00Z" }
+    },
+    {
+      "id": "usr_009",
+      "userName": "alerts-bot@seatbase.com",
+      "name": { "givenName": "Alerts", "familyName": "Bot" },
+      "emails": [{ "value": "alerts-bot@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "ServiceAccount",
+      "title": null,
+      "department": "Infrastructure",
+      "meta": { "created": "2023-01-01T00:00:00Z", "lastModified": "2023-01-01T00:00:00Z" }
+    },
+    {
+      "id": "usr_010",
+      "userName": "michael.brown@seatbase.com",
+      "name": { "givenName": "Michael", "familyName": "Brown" },
+      "emails": [{ "value": "michael.brown@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "Chief Financial Officer",
+      "department": "Finance",
+      "meta": { "created": "2020-03-01T09:00:00Z", "lastModified": "2025-01-15T10:00:00Z" }
+    },
+    {
+      "id": "usr_011",
+      "userName": "liu.wei@seatbase.com",
+      "name": { "givenName": "Wei", "familyName": "Liu" },
+      "emails": [{ "value": "liu.wei@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "DevOps Engineer",
+      "department": "Infrastructure",
+      "meta": { "created": "2023-07-17T09:00:00Z", "lastModified": "2025-02-28T08:30:00Z" }
+    },
+    {
+      "id": "usr_012",
+      "userName": "anna.kowalski@seatbase.com",
+      "name": { "givenName": "Anna", "familyName": "Kowalski" },
+      "emails": [{ "value": "anna.kowalski@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Guest",
+      "title": null,
+      "department": null,
+      "meta": { "created": "2025-01-08T11:00:00Z", "lastModified": "2025-01-08T11:00:00Z" }
+    },
+    {
+      "id": "usr_013",
+      "userName": "support@seatbase.com",
+      "name": { "givenName": "Seatbase", "familyName": "Support" },
+      "emails": [{ "value": "support@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "ServiceAccount",
+      "title": null,
+      "department": "Customer Success",
+      "meta": { "created": "2020-01-01T00:00:00Z", "lastModified": "2020-01-01T00:00:00Z" }
+    },
+    {
+      "id": "usr_014",
+      "userName": "james.wilson@seatbase.com",
+      "name": { "givenName": "James", "familyName": "Wilson" },
+      "emails": [{ "value": "james.wilson@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "UX Designer",
+      "department": "Design",
+      "meta": { "created": "2023-04-01T09:00:00Z", "lastModified": "2025-03-10T14:00:00Z" }
+    },
+    {
+      "id": "usr_015",
+      "userName": "fatima.al-hassan@seatbase.com",
+      "name": { "givenName": "Fatima", "familyName": "Al-Hassan" },
+      "emails": [{ "value": "fatima.al-hassan@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "Legal Counsel",
+      "department": "Legal",
+      "meta": { "created": "2022-11-01T09:00:00Z", "lastModified": "2025-01-20T10:00:00Z" }
+    },
+    {
+      "id": "usr_016",
+      "userName": "ci-runner@seatbase.com",
+      "name": { "givenName": "CI", "familyName": "Runner" },
+      "emails": [{ "value": "ci-runner@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "ServiceAccount",
+      "title": null,
+      "department": "Engineering",
+      "meta": { "created": "2022-06-15T00:00:00Z", "lastModified": "2022-06-15T00:00:00Z" }
+    },
+    {
+      "id": "usr_017",
+      "userName": "david.kim@seatbase.com",
+      "name": { "givenName": "David", "familyName": "Kim" },
+      "emails": [{ "value": "david.kim@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "Marketing Lead",
+      "department": "Marketing",
+      "meta": { "created": "2021-08-23T09:00:00Z", "lastModified": "2025-02-05T09:00:00Z" }
+    },
+    {
+      "id": "usr_018",
+      "userName": "nina.petrov@seatbase.com",
+      "name": { "givenName": "Nina", "familyName": "Petrov" },
+      "emails": [{ "value": "nina.petrov@seatbase.com", "primary": true }],
+      "active": false,
+      "userType": "Guest",
+      "title": null,
+      "department": null,
+      "meta": { "created": "2024-06-01T10:00:00Z", "lastModified": "2024-12-01T10:00:00Z" }
+    },
+    {
+      "id": "usr_019",
+      "userName": "billing@seatbase.com",
+      "name": { "givenName": "Seatbase", "familyName": "Billing" },
+      "emails": [{ "value": "billing@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "ServiceAccount",
+      "title": null,
+      "department": "Finance",
+      "meta": { "created": "2020-01-01T00:00:00Z", "lastModified": "2020-01-01T00:00:00Z" }
+    },
+    {
+      "id": "usr_020",
+      "userName": "oliver.schmidt@seatbase.com",
+      "name": { "givenName": "Oliver", "familyName": "Schmidt" },
+      "emails": [{ "value": "oliver.schmidt@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "Software Engineer",
+      "department": "Engineering",
+      "meta": { "created": "2024-09-02T09:00:00Z", "lastModified": "2025-04-10T08:00:00Z" }
+    },
+    {
+      "id": "usr_021",
+      "userName": "amara.diallo@seatbase.com",
+      "name": { "givenName": "Amara", "familyName": "Diallo" },
+      "emails": [{ "value": "amara.diallo@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "Customer Success Manager",
+      "department": "Customer Success",
+      "meta": { "created": "2023-03-15T09:00:00Z", "lastModified": "2025-03-20T10:00:00Z" }
+    },
+    {
+      "id": "usr_022",
+      "userName": "raj.sharma@seatbase.com",
+      "name": { "givenName": "Raj", "familyName": "Sharma" },
+      "emails": [{ "value": "raj.sharma@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Guest",
+      "title": null,
+      "department": null,
+      "meta": { "created": "2025-02-10T14:00:00Z", "lastModified": "2025-02-10T14:00:00Z" }
+    },
+    {
+      "id": "usr_023",
+      "userName": "noreply@seatbase.com",
+      "name": { "givenName": "No", "familyName": "Reply" },
+      "emails": [{ "value": "noreply@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "ServiceAccount",
+      "title": null,
+      "department": null,
+      "meta": { "created": "2020-01-01T00:00:00Z", "lastModified": "2020-01-01T00:00:00Z" }
+    },
+    {
+      "id": "usr_024",
+      "userName": "isabella.rossi@seatbase.com",
+      "name": { "givenName": "Isabella", "familyName": "Rossi" },
+      "emails": [{ "value": "isabella.rossi@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "Head of Sales",
+      "department": "Sales",
+      "meta": { "created": "2021-02-01T09:00:00Z", "lastModified": "2025-04-01T11:00:00Z" }
+    },
+    {
+      "id": "usr_025",
+      "userName": "alex.taylor@seatbase.com",
+      "name": { "givenName": "Alex", "familyName": "Taylor" },
+      "emails": [{ "value": "alex.taylor@seatbase.com", "primary": true }],
+      "active": true,
+      "userType": "Member",
+      "title": "Security Engineer",
+      "department": "Engineering",
+      "meta": { "created": "2022-04-18T09:00:00Z", "lastModified": "2025-02-14T13:00:00Z" }
+    }
+  ]
+}
