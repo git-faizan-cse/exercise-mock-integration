@@ -5,8 +5,8 @@ import {
   IntegrationCredential,
   IntegrationStatus,
   NullableString,
-} from '@seatbasehq/integration-kit';
-import { SeatbaseUsersAdapter } from './resources/users/users.adapter';
+} from "@seatbasehq/integration-kit";
+import { SeatbaseUsersAdapter } from "./resources/users/users.adapter";
 
 export class SeatbaseIntegrationProvider extends AbstractIntegrationProvider {
   public readonly ready: Promise<void>;
@@ -17,8 +17,8 @@ export class SeatbaseIntegrationProvider extends AbstractIntegrationProvider {
     tenantId?: NullableString,
   ) {
     super(credentials, {
-      provider: 'seatbase',
-      suite: 'seatbase',
+      provider: "seatbase",
+      suite: "seatbase",
       accountId,
       tenantId,
     });
@@ -35,23 +35,47 @@ export class SeatbaseIntegrationProvider extends AbstractIntegrationProvider {
 
     const adapters = [new SeatbaseUsersAdapter(client)];
 
-    Object.assign(this, ...adapters.map((a: any) => {
-      const proto = Object.getPrototypeOf(a);
-      return Object.fromEntries(
-        Object.getOwnPropertyNames(proto)
-          .filter((k) => k !== 'constructor')
-          .map((k) => [k, proto[k].bind(a)]),
-      );
-    }));
+    Object.assign(
+      this,
+      ...adapters.map((a: any) => {
+        const proto = Object.getPrototypeOf(a);
+        return Object.fromEntries(
+          Object.getOwnPropertyNames(proto)
+            .filter((k) => k !== "constructor")
+            .map((k) => [k, proto[k].bind(a)]),
+        );
+      }),
+    );
   }
 
   protected async auth(): Promise<{ baseUrl: string; token: string }> {
     const creds = this.credentials as ApiKeyCredential;
-    throw new Error('Not implemented');
+    if (!creds || !creds.apiKey) {
+      throw new Error("Missing API Key credentials");
+    }
+    return {
+      baseUrl: "http://localhost:3001",
+      token: creds.apiKey,
+    };
   }
 
-  @Action('seatbase', 'status')
+  @Action("seatbase", "status")
   async status(): Promise<IntegrationStatus> {
-    throw new Error('Not implemented');
+    try {
+      await this.ready;
+      const client = await this.auth(); // Use auth() to get the client details
+      const response = await fetch(`${client.baseUrl}/users`, {
+        headers: {
+          Authorization: `Bearer ${client.token}`,
+        },
+      });
+
+      if (response.ok) {
+        return { ok: true };
+      }
+      return { ok: false, error: `API returned status: ${response.status}` };
+    } catch (error: any) {
+      return { ok: false, error: error?.message ?? String(error) };
+    }
   }
 }
