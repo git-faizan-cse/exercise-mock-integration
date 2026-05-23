@@ -17,8 +17,8 @@ unzip integration-kit.zip -d integration-kit
 cd integration-kit
 npm link
 
-# In your project, link it
-cd your-project
+# In your integration project, link it
+cd integration
 npm link @seatbasehq/integration-kit
 ```
 

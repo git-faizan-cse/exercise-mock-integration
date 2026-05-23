@@ -1,0 +1,10 @@
+{
+  "id": "seatbase",
+  "slug": "seatbase",
+  "name": "Seatbase",
+  "type": "subscription",
+  "credentials_type": "api_key",
+  "capabilities": {
+    "users": { "create": true, "read": true, "update": true, "delete": true }
+  }
+}

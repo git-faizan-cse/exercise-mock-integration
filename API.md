@@ -45,6 +45,19 @@ curl -X POST http://localhost:3001/users \
 
 Returns `409` if a user with the same `userName` already exists.
 
+### `PATCH /users/:id`
+```bash
+curl -X PATCH http://localhost:3001/users/usr_001 \
+  -H "Authorization: Bearer seatbase-interview-token" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "name": { "givenName": "Johnny", "familyName": "Doe" },
+    "title": "VP of Engineering"
+  }'
+```
+
+Returns the updated user. Returns `404` if the user does not exist.
+
 ### `DELETE /users/:id`
 ```bash
 curl -X DELETE http://localhost:3001/users/usr_001 \

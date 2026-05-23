@@ -23,7 +23,6 @@ server.use((req, res, next) => {
 server.use(middlewares);
 server.use(jsonServer.bodyParser);
 
-// Custom ID and meta on create
 server.use((req, res, next) => {
   if (req.method === 'POST' && req.path === '/users') {
     const db = router.db.getState();
@@ -40,6 +39,11 @@ server.use((req, res, next) => {
     req.body.userType = req.body.userType ?? 'Member';
     req.body.meta = { created: new Date().toISOString() };
   }
+
+  if (req.method === 'PATCH' && req.path.startsWith('/users/')) {
+    req.body.meta = { lastModified: new Date().toISOString() };
+  }
+
   next();
 });
 

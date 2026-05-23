@@ -1,0 +1,23 @@
+{
+  "name": "@seatbasehq/integration-seatbase",
+  "version": "0.0.1",
+  "description": "Seatbase integration exercise",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc && npx @seatbasehq/integration-kit generate-actions-manifest --root . --slug seatbase",
+    "watch": "tsc --watch",
+    "test": "npm run build && node --test test/**/*.test.mjs",
+    "lint": "eslint",
+    "lint:fix": "eslint --fix"
+  },
+  "dependencies": {
+    "@seatbasehq/integration-kit": "*"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.0.0",
+    "eslint": "^9.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0"
+  }
+}

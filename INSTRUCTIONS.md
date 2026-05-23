@@ -15,6 +15,7 @@ See [SETUP.md](./SETUP.md) to get the API running and [API.md](./API.md) for the
 | `getUsers` | Fetch all users and return them as `UnifiedUser[]` |
 | `getUserById` | Fetch a single user by ID and return it as `UnifiedUser` |
 | `createUser` | Accept a `UserCreateDTO`, create the user via the API, and return the created `UnifiedUser` |
+| `updateUserById` | Accept a `UserUpdateDTO`, update the user via the API, and return the updated `UnifiedUser` |
 | `deleteUserById` | Delete a user by ID and return `true` on success |
 
 ---
